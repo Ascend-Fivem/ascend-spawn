@@ -6,6 +6,7 @@ description 'Allows players to select a spawn point from a list of available loc
 version '1.0.0'
 
 shared_scripts {
+    '@ascend-base/bridge/qb/names.lua', -- keep first
     '@ascend-base/shared/locale.lua',
     'locales/en.lua',
     'locales/*.lua',
@@ -28,3 +29,5 @@ files {
     'html/vue.js',
     'html/reset.css'
 }
+
+provide 'qb-spawn'
